@@ -1,0 +1,20 @@
+{
+  "password_policy": {
+    "min_length": 14,
+    "require_complexity": true
+  },
+  "firewall": {
+    "enabled": true
+  },
+  "disk_encryption": {
+    "enabled": true,
+    "type": "BitLocker"
+  },
+  "mfa": {
+    "enabled": true
+  },
+  "antivirus": {
+    "installed": true,
+    "up_to_date": true
+  }
+}

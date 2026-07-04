@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Compliance Report — noncompliant_config</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+          background: #f6f7f9; color: #1c1c1e; margin: 0; padding: 32px; }
+  .card { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 12px;
+           box-shadow: 0 1px 4px rgba(0,0,0,0.08); padding: 32px; }
+  h1 { margin-top: 0; font-size: 22px; }
+  .meta { color: #6b7280; font-size: 13px; margin-bottom: 24px; }
+  .score-row { display: flex; gap: 24px; margin-bottom: 28px; flex-wrap: wrap; }
+  .score-box { flex: 1; min-width: 160px; background: #f9fafb; border-radius: 10px;
+                padding: 16px; text-align: center; }
+  .score-box .value { font-size: 28px; font-weight: 700; }
+  .score-box .label { font-size: 12px; color: #6b7280; margin-top: 4px; }
+  .grade { color: #c92a2a; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; background: #f3f4f6; padding: 10px 8px; }
+  td { padding: 10px 8px; border-bottom: 1px solid #eee; vertical-align: top; }
+  tr.fail { background: #fff5f5; }
+  tr.pass td.status-cell { color: #1a7f37; font-weight: 600; }
+  tr.fail td.status-cell { color: #c92a2a; font-weight: 600; }
+  .cat { color: #6b7280; font-size: 11px; margin-top: 2px; }
+  .remediation { color: #a34b00; font-size: 12px; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Compliance Report — noncompliant_config</h1>
+    <div class="meta">Generated 2026-07-04T04:52:17+00:00</div>
+
+    <div class="score-row">
+      <div class="score-box"><div class="value">28.6%</div><div class="label">Simple score</div></div>
+      <div class="score-box"><div class="value">31.6%</div><div class="label">Severity-weighted score</div></div>
+      <div class="score-box"><div class="value grade">F</div><div class="label">Grade</div></div>
+      <div class="score-box"><div class="value">2/7</div><div class="label">Checks passed</div></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>ID</th><th>Check</th><th>Severity</th><th>Status</th><th>Actual</th><th>Expected</th></tr>
+      </thead>
+      <tbody>
+        
+        <tr class="fail">
+          <td>PWD-001</td>
+          <td>Minimum password length<div class="cat">Password Policy</div><div class="remediation">Fix: Set the minimum password length policy to at least 12 characters.</div></td>
+          <td>High</td>
+          <td class="status-cell">FAIL</td>
+          <td>8</td>
+          <td>>= 12 characters</td>
+        </tr>
+        <tr class="fail">
+          <td>PWD-002</td>
+          <td>Password complexity required<div class="cat">Password Policy</div><div class="remediation">Fix: Enable password complexity requirements (mix of uppercase, lowercase, numbers, and symbols).</div></td>
+          <td>Medium</td>
+          <td class="status-cell">FAIL</td>
+          <td>False</td>
+          <td>True (upper/lower/number/symbol required)</td>
+        </tr>
+        <tr class="fail">
+          <td>FW-001</td>
+          <td>Firewall enabled<div class="cat">Network Security</div><div class="remediation">Fix: Enable the host or network firewall.</div></td>
+          <td>High</td>
+          <td class="status-cell">FAIL</td>
+          <td>False</td>
+          <td>True</td>
+        </tr>
+        <tr class="fail">
+          <td>ENC-001</td>
+          <td>Disk encryption enabled<div class="cat">Data Protection</div><div class="remediation">Fix: Enable full-disk encryption (e.g. BitLocker, FileVault, LUKS).</div></td>
+          <td>High</td>
+          <td class="status-cell">FAIL</td>
+          <td>False</td>
+          <td>True</td>
+        </tr>
+        <tr class="pass">
+          <td>MFA-001</td>
+          <td>Multi-factor authentication enabled<div class="cat">Identity & Access</div></td>
+          <td>High</td>
+          <td class="status-cell">PASS</td>
+          <td>True</td>
+          <td>True</td>
+        </tr>
+        <tr class="pass">
+          <td>AV-001</td>
+          <td>Antivirus / EDR installed<div class="cat">Endpoint Protection</div></td>
+          <td>High</td>
+          <td class="status-cell">PASS</td>
+          <td>True</td>
+          <td>True</td>
+        </tr>
+        <tr class="fail">
+          <td>AV-002</td>
+          <td>Antivirus definitions up to date<div class="cat">Endpoint Protection</div><div class="remediation">Fix: Update antivirus signature/definition files and enable automatic updates.</div></td>
+          <td>Medium</td>
+          <td class="status-cell">FAIL</td>
+          <td>False</td>
+          <td>True</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

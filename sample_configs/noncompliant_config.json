@@ -1,0 +1,19 @@
+{
+  "password_policy": {
+    "min_length": 8,
+    "require_complexity": false
+  },
+  "firewall": {
+    "enabled": false
+  },
+  "disk_encryption": {
+    "enabled": false
+  },
+  "mfa": {
+    "enabled": true
+  },
+  "antivirus": {
+    "installed": true,
+    "up_to_date": false
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "system_name": "compliant_config",
+  "generated_at": "2026-07-04T04:52:43+00:00",
+  "score": {
+    "total_checks": 7,
+    "passed": 7,
+    "failed": 0,
+    "simple_score_pct": 100.0,
+    "severity_weighted_score_pct": 100.0,
+    "failed_by_severity": {
+      "High": 0,
+      "Medium": 0,
+      "Low": 0
+    }
+  },
+  "checks": [
+    {
+      "id": "PWD-001",
+      "name": "Minimum password length",
+      "category": "Password Policy",
+      "severity": "High",
+      "status": "pass",
+      "expected": ">= 12 characters",
+      "actual": "14",
+      "remediation": null
+    },
+    {
+      "id": "PWD-002",
+      "name": "Password complexity required",
+      "category": "Password Policy",
+      "severity": "Medium",
+      "status": "pass",
+      "expected": "True (upper/lower/number/symbol required)",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "FW-001",
+      "name": "Firewall enabled",
+      "category": "Network Security",
+      "severity": "High",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "ENC-001",
+      "name": "Disk encryption enabled",
+      "category": "Data Protection",
+      "severity": "High",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "MFA-001",
+      "name": "Multi-factor authentication enabled",
+      "category": "Identity & Access",
+      "severity": "High",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "AV-001",
+      "name": "Antivirus / EDR installed",
+      "category": "Endpoint Protection",
+      "severity": "High",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "AV-002",
+      "name": "Antivirus definitions up to date",
+      "category": "Endpoint Protection",
+      "severity": "Medium",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    }
+  ]
+}

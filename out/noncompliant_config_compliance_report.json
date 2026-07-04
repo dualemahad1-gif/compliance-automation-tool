@@ -1,0 +1,88 @@
+{
+  "system_name": "noncompliant_config",
+  "generated_at": "2026-07-04T04:52:17+00:00",
+  "score": {
+    "total_checks": 7,
+    "passed": 2,
+    "failed": 5,
+    "simple_score_pct": 28.6,
+    "severity_weighted_score_pct": 31.6,
+    "failed_by_severity": {
+      "High": 3,
+      "Medium": 2,
+      "Low": 0
+    }
+  },
+  "checks": [
+    {
+      "id": "PWD-001",
+      "name": "Minimum password length",
+      "category": "Password Policy",
+      "severity": "High",
+      "status": "fail",
+      "expected": ">= 12 characters",
+      "actual": "8",
+      "remediation": "Set the minimum password length policy to at least 12 characters."
+    },
+    {
+      "id": "PWD-002",
+      "name": "Password complexity required",
+      "category": "Password Policy",
+      "severity": "Medium",
+      "status": "fail",
+      "expected": "True (upper/lower/number/symbol required)",
+      "actual": "False",
+      "remediation": "Enable password complexity requirements (mix of uppercase, lowercase, numbers, and symbols)."
+    },
+    {
+      "id": "FW-001",
+      "name": "Firewall enabled",
+      "category": "Network Security",
+      "severity": "High",
+      "status": "fail",
+      "expected": "True",
+      "actual": "False",
+      "remediation": "Enable the host or network firewall."
+    },
+    {
+      "id": "ENC-001",
+      "name": "Disk encryption enabled",
+      "category": "Data Protection",
+      "severity": "High",
+      "status": "fail",
+      "expected": "True",
+      "actual": "False",
+      "remediation": "Enable full-disk encryption (e.g. BitLocker, FileVault, LUKS)."
+    },
+    {
+      "id": "MFA-001",
+      "name": "Multi-factor authentication enabled",
+      "category": "Identity & Access",
+      "severity": "High",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "AV-001",
+      "name": "Antivirus / EDR installed",
+      "category": "Endpoint Protection",
+      "severity": "High",
+      "status": "pass",
+      "expected": "True",
+      "actual": "True",
+      "remediation": null
+    },
+    {
+      "id": "AV-002",
+      "name": "Antivirus definitions up to date",
+      "category": "Endpoint Protection",
+      "severity": "Medium",
+      "status": "fail",
+      "expected": "True",
+      "actual": "False",
+      "remediation": "Update antivirus signature/definition files and enable automatic updates."
+    }
+  ]
+}
